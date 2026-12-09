@@ -1,2 +1,1 @@
-# nc-preview
-Preview build. All rights reserved.
+Private preview build. Not for distribution. All rights reserved.
